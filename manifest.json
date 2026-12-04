@@ -19,10 +19,10 @@
       "oldNames": [],
       "enabled": true,
       "fileName": "LMT.zip",
-      "sha1": "89aacde77679b8432492d9dcba3d146260820248",
-      "size": 32825606,
-      "url": "https://raw.githubusercontent.com/ROIIZROILMT/LMT-SEKRETIKI/5e26e0c4337e92a19ac01da3128c1aedf5bb02fd/files/LMT.zip",
-      "updated": "19.11.2026 18:26"
+      "sha1": "5108e8ceebc53cf903ab5d5cc16e12f58ba6ff34",
+      "size": 33777230,
+      "url": "https://raw.githubusercontent.com/ROIIZROILMT/LMT-SEKRETIKI/661c1ce8b353f24943385a9e1028976004eee11b/files/LMT.zip",
+      "updated": "04.12.2026 20:10"
     },
     {
       "id": "pack:7c52d610",
@@ -91,5 +91,5 @@
     }
   ],
   "schema": 1,
-  "updated": "19.11.2026 18:26"
+  "updated": "04.12.2026 20:10"
 }
