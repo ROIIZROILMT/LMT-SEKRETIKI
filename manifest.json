@@ -69,10 +69,10 @@
       "oldNames": [],
       "enabled": true,
       "fileName": "RPRenames-LMT-1.0.0.jar",
-      "sha1": "38e76124ec94b6af5a41f855b6ebcb8372dc244b",
-      "size": 36068,
-      "url": "https://raw.githubusercontent.com/ROIIZROILMT/LMT-SEKRETIKI/cb486e098b69d2f8e89b788025daff00ba27cf04/files/RPRenames-LMT-1.0.0.jar",
-      "updated": "15.11.2026 11:56"
+      "sha1": "ac535decff19911b037395ce4fc853b5120b0221",
+      "size": 63157,
+      "url": "https://raw.githubusercontent.com/ROIIZROILMT/LMT-SEKRETIKI/5d576185b80f457746577f474cd4fd217919d6e8/files/RPRenames-LMT-1.0.0.jar",
+      "updated": "13.12.2026 04:44"
     },
     {
       "id": "mod:lmtupdater",
@@ -91,5 +91,5 @@
     }
   ],
   "schema": 1,
-  "updated": "04.12.2026 20:10"
+  "updated": "13.12.2026 04:44"
 }
